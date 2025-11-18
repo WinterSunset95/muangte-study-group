@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Collab - Group Study Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Setup Screen / Join Group Page -->
+        <div id="setup-screen" class="screen active">
+            <div class="setup-content">
+                <div class="setup-header">
+                    <h1 class="app-title">StudyCollab</h1>
+                    <p class="app-subtitle">Learn Together, Grow Together</p>
+                </div>
+
+                <form id="setup-form" class="setup-form" autocomplete="off">
+                    <div class="form-group">
+                        <label for="username">What's your name?</label>
+                        <input type="text" id="username" placeholder="Enter your name..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Choose Your Study Group</label>
+                        <div class="group-selector">
+                            <input type="radio" id="math-group" name="subject" value="Mathematics" required>
+                            <label for="math-group" class="radio-label">
+                                <span class="group-icon">∑</span>
+                                <span class="group-name">Mathematics</span>
+                            </label>
+
+                            <input type="radio" id="science-group" name="subject" value="Science" required>
+                            <label for="science-group" class="radio-label">
+                                <span class="group-icon">⚗️</span>
+                                <span class="group-name">Science</span>
+                            </label>
+
+                            <input type="radio" id="history-group" name="subject" value="History" required>
+                            <label for="history-group" class="radio-label">
+                                <span class="group-icon">📜</span>
+                                <span class="group-name">History</span>
+                            </label>
+
+                            <input type="radio" id="literature-group" name="subject" value="Literature" required>
+                            <label for="literature-group" class="radio-label">
+                                <span class="group-icon">📚</span>
+                                <span class="group-name">Literature</span>
+                            </label>
+
+                            <input type="radio" id="cs-group" name="subject" value="Computer Science" required>
+                            <label for="cs-group" class="radio-label">
+                                <span class="group-icon">💻</span>
+                                <span class="group-name">Computer Science</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg">Join Group</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Chat Screen -->
+        <div id="chat-screen" class="screen">
+            <div class="chat-wrapper">
+                <header class="chat-header">
+                    <button id="back-btn" class="back-button" title="Back to groups">
+                        <span>←</span>
+                    </button>
+                    <div class="header-content">
+                        <h2 id="group-title-header">Study Group</h2>
+                        <p class="header-subtitle" id="user-info">as John</p>
+                    </div>
+                    <div class="header-spacer"></div>
+                </header>
+
+                <div id="messages-area" class="messages-area">
+                    <div class="message message-system">
+                        <div class="message-content">You have joined the group.</div>
+                    </div>
+                </div>
+
+                <form id="message-form" class="message-form" autocomplete="off">
+                    <input
+                        type="text"
+                        id="message-input"
+                        class="message-input"
+                        placeholder="Share your thoughts..."
+                        required
+                    >
+                    <button type="submit" class="btn btn-send">
+                        <span>Send</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js" type="module"></script>
+</body>
+</html>
